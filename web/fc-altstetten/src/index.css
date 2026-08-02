@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* FC Altstetten green/white identity, expanded into a modern scale */
+  --color-pitch-950: #041b0f;
+  --color-pitch-900: #062712;
+  --color-pitch-850: #083118;
+  --color-pitch-800: #0b3d1e;
+  --color-pitch-700: #0f5c33;
+  --color-pitch-600: #157a41;
+  --color-pitch-500: #1c9950;
+  --color-pitch-400: #2fb861;
+  --color-pitch-300: #5cd583;
+  --color-pitch-200: #9be9b1;
+  --color-pitch-100: #d3f7dd;
+  --color-pitch-50: #f0fbf3;
+
+  --color-lime-400: #a6e22e;
+  --color-lime-300: #c3f04d;
+
+  --color-ink-900: #06120a;
+  --color-ink-700: #12241a;
+
+  --shadow-glow: 0 0 60px -12px rgba(92, 213, 131, 0.55);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-pitch-950);
+  color: var(--color-pitch-50);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--color-lime-400);
+  color: var(--color-ink-900);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-pitch-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-pitch-600);
+  border-radius: 999px;
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #d3f7dd 0%, #5cd583 45%, #a6e22e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-label {
+  letter-spacing: 0.35em;
+}
