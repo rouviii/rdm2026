@@ -4,6 +4,7 @@ import { Sparkles } from '@react-three/drei'
 import { EffectComposer, Bloom, Vignette } from '@react-three/postprocessing'
 import * as THREE from 'three'
 import { createPitchTexture } from './pitchTexture'
+import { Crest3D } from './Crest3D'
 
 function Field() {
   const { texture, length, width } = useMemo(() => createPitchTexture(), [])
@@ -107,6 +108,7 @@ export function PitchScene({ className }: { className?: string }) {
           <group rotation={[0, -0.12, 0]}>
             <Field />
             <Floodlights />
+            <Crest3D />
             <Sparkles
               count={60}
               scale={[70, 20, 50]}

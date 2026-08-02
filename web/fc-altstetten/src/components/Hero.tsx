@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion'
 import { PitchScene } from '../three/PitchScene'
-import { Logo } from './Logo'
 
 export function Hero() {
   return (
@@ -15,14 +14,9 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-pitch-950/70 via-transparent to-pitch-950" />
 
       <div className="relative z-20 flex w-full max-w-3xl flex-col items-center px-6 text-center">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.85, y: 20 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 1, ease: 'easeOut' }}
-          className="mb-6 w-40 sm:w-48 md:w-56 drop-shadow-[0_0_50px_rgba(92,213,131,0.35)]"
-        >
-          <Logo />
-        </motion.div>
+        {/* space reserved for the 3D crest, which now lives in the Canvas
+            behind this content instead of an HTML overlay */}
+        <div className="h-[28vh] min-h-[11rem] sm:h-[30vh]" aria-hidden="true" />
 
         <motion.p
           initial={{ opacity: 0, y: 10 }}
